@@ -42,6 +42,13 @@ Meu dia a dia é manter sistemas de pé e entender por que eles caem: observabil
 * **Pós-incidente:** gera relatórios de RCA em Markdown para incidentes HIGH e CRITICAL.
 * **CI:** execução automatizada do workflow em GitHub Actions a cada push.
 
+⚡ **[Renewable Operations Monitoring Lab](https://github.com/taylorconde/renewable-ops-monitoring)** Laboratório de operação e monitoramento de uma API de usinas de energia renovável, com FastAPI, PostgreSQL e Prometheus em Docker Compose.
+
+* **Observabilidade:** métricas HTTP expostas em `/metrics` e coletadas pelo Prometheus.
+* **Simulação de falhas:** endpoints que geram erro 500, latência, 4xx, 401/403 e exceções para treinar diagnóstico.
+* **Operação:** runbook de conectividade com PostgreSQL, scripts de health check e senha injetada via Docker secrets.
+* **CI:** GitHub Actions sobe a stack inteira e valida API, banco e scrape do Prometheus.
+
 📋 **[Task Tracker API](https://github.com/taylorconde/task-tracker)** API RESTful em **Java puro (sem Spring ou Hibernate)** para entender HTTP em baixo nível.
 
 * Servidor HTTP nativo, persistência intercambiável (PostgreSQL, SQLite, JSON) com *Repository* e *Strategy*.
