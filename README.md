@@ -1,63 +1,69 @@
 ###
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="40" alt="JavaScript"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="Spring"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes"/>&nbsp; <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="40" alt="Grafana"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="40" alt="Prometheus"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/influxdb/influxdb-original.svg" height="40" alt="InfluxDB"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="GitHub Actions"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL"/>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java"/>
 </div>
 <br>
 
 <div align="left">
   <a href="mailto:taylorconde@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/john-taylor-verified" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <a href="https://www.linkedin.com/in/john-taylor-verified" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
 
 ---
 
-### John Taylor — Backend & DevOps Engineer 👋
+### John Taylor — Infraestrutura & SRE | DevOps 👋
 
-Sou um Desenvolvedor Backend com uma década de experiência prática em infraestrutura de TI, redes e suporte a sistemas críticos. Meu foco é construir APIs robustas, escaláveis e seguras, aplicando uma mentalidade de **DevOps** desde a primeira linha de código.
+Sou profissional de **Infraestrutura e Confiabilidade (SRE)** com mais de uma década em redes, sistemas Linux e operação de ambientes críticos. Hoje atuo como **Analista de Operações e Monitoramento (NOC) na Delfos**, na operação 24/7 de uma plataforma de IA para energia renovável, com usinas eólicas e solares na América Latina e na Europa.
 
-Meu trabalho vai além de apenas implementar funcionalidades. Por ter atuado anos garantindo a estabilidade de servidores e redes, eu desenho aplicações pensando em como elas se comportarão em ambientes reais — lidando com gargalos de rede, otimização de recursos, resiliência a falhas e facilidade de monitoramento (observabilidade).
+Meu dia a dia é manter sistemas de pé e entender por que eles caem: observabilidade, triagem de alertas, troubleshooting de telemetria e escalonamento até a resolução. Uso **Python** para automatizar rotinas operacionais e trago do desenvolvimento backend a capacidade de ler o código e entender como a aplicação se comporta em produção.
 
-Trabalho principalmente com **Java, Spring Boot e Node.js**, unindo arquitetura de software com automação de infraestrutura para entregar sistemas prontos para produção.
-
-🧠 **Foco em Engenharia e Operações**
-* **Desenvolvimento Backend:** APIs RESTful, modelagem de dados e arquitetura de microsserviços.
-* **Mentalidade DevOps (CI/CD):** Integração e entrega contínuas, infraestrutura como código e conteinerização.
-* **Resiliência e Diagnóstico:** Alta capacidade de *troubleshooting*, análise de logs, rastreamento de requisições HTTP e mitigação de incidentes.
-* **Redes e Sistemas:** Profundo entendimento de como as aplicações se comunicam (TCP/IP, DNS, roteamento) e interagem com o sistema operacional (Linux).
+🧠 **Foco em Confiabilidade e Operações**
+* **Observabilidade:** dashboards no Grafana, séries temporais no InfluxDB, métricas com Prometheus e análise de logs (ELK).
+* **Resposta a Incidentes:** triagem por criticidade, primeiro tratamento, escalonamento, comunicação com cliente (PT/EN) e RCA.
+* **Troubleshooting:** diagnóstico em Linux, conectividade, coletores de dados e falhas de ingestão de séries temporais.
+* **Automação e DevOps:** scripts Python, CI/CD, conteinerização e operação versionada em Git (relatórios e handover de turno).
+* **Redes:** VLANs, roteamento, firewall, VPN, TCP/IP e DNS, com quase 9 anos em infraestrutura de provedor de internet.
 
 🛠️ **Stack Tecnológica & Ferramentas**
 
-* **Linguagens:** Java (17/21), Python, JavaScript, C# e SQL
-* **Frameworks & Ecossistema:** Spring Boot, Spring Security, Node.js, React
-* **Bancos de Dados & Dados:** PostgreSQL, SQLite, Spring Data JPA, Flyway (Migrations)
-* **Testes & Qualidade:** JUnit 5, Playwright (E2E), Postman/Insomnia, TDD e análise de *Status Codes*
-* **Infraestrutura, Cloud & DevOps:** CI/CD (GitHub Actions), Docker & Docker Compose, Kubernetes, AWS, VMware, Linux Servers e Redes (TCP/IP, DNS, Roteamento)
-* **Arquitetura & Ferramentas:** Git/GitHub, Maven, MapStruct, Autenticação JWT, RESTful APIs
+* **Observabilidade:** Grafana, Prometheus, InfluxDB, Kibana (ELK)
+* **Cloud & Containers:** AWS, Kubernetes (EKS), Docker & Docker Compose
+* **CI/CD & Automação:** GitHub Actions, GitLab, Jenkins, Python, Bash, Dagster
+* **Sistemas & Redes:** Linux Servers, Mikrotik, Huawei, Datacom, VPN, VLAN, TCP/IP, DNS, enlaces de rádio
+* **Dados:** PostgreSQL, InfluxDB, SQLite
+* **Backend:** Java (17/21), Spring Boot, FastAPI, APIs RESTful
+* **Processos:** ITIL, gestão de incidentes, runbooks, handover de turno
 
 📂 **Projetos em Destaque**
 
-📋 **[Task Tracker API](https://github.com/taylorconde/task-tracker)** Uma API RESTful completa de gerenciamento de tarefas, desenvolvida do zero em **Java Puro (sem Spring ou Hibernate)** para explorar profundamente o protocolo HTTP, arquitetura de software e persistência de dados.
+🚨 **[Incident Response Simulator](https://github.com/taylorconde/incident-simulator)** Simulador local do ciclo **detectar → triar → responder → documentar**, inspirado na stack serverless da AWS (CloudWatch, Lambda, Step Functions e DynamoDB), sem depender de conta AWS.
 
-* **Foco em Fundamentos:** Gerenciamento manual do servidor HTTP nativo (`com.sun.net.httpserver`), controle granular de requisições, serialização JSON e *Status Codes*, refletindo um entendimento profundo de como as APIs operam em baixo nível.
-* **Múltiplas Estratégias de Persistência:** Implementação do *Repository Pattern* e *Strategy Pattern* permitindo alternar de forma transparente entre PostgreSQL, SQLite local e arquivos JSON puro.
-* **Resiliência e Testes:** Cobertura de testes unitários e de integração (JUnit 5), além de testes E2E com Playwright em pipelines de CI/CD (GitHub Actions).
-* **Interface e DevOps:** Front-end acoplado com Kanban *drag-and-drop* e ambiente totalmente conteinerizado via Docker.
+* **Orquestração:** máquina de estados que valida, enriquece e roteia incidentes por severidade (auto-resolve, war room, on-call).
+* **Pós-incidente:** gera relatórios de RCA em Markdown para incidentes HIGH e CRITICAL.
+* **CI:** execução automatizada do workflow em GitHub Actions a cada push.
 
-📊 **[FinControl](https://github.com/taylorconde/fincontrol)** Uma API RESTful de controle financeiro projetada para alta confiabilidade na ingestão de dados, com importação e processamento em lote de extratos bancários.
+📋 **[Task Tracker API](https://github.com/taylorconde/task-tracker)** API RESTful em **Java puro (sem Spring ou Hibernate)** para entender HTTP em baixo nível.
 
-* **Processamento de Dados e IA:** Implementação de rotinas de *parsing* de arquivos complexos (PDFs com Apache PDFBox e planilhas com Apache POI), integrando com a API do Google Gemini para categorização automatizada de dados não estruturados.
-* **Arquitetura e Boas Práticas:** Construída com **Java 21 e Spring Boot 3**, aplicando *Layered Architecture*, padrão DTO com MapStruct (type-safe) e autenticação *stateless* baseada em JWT com Spring Security.
-* **Resiliência e Observabilidade:** Tratamento global de erros (`@RestControllerAdvice`) garantindo retornos HTTP consistentes e previsíveis para quem consome a API, facilitando o diagnóstico de falhas (*troubleshooting*).
-* **Modelagem de Dados e Performance:** Banco de dados PostgreSQL com versionamento de *schema* gerenciado via Flyway e criação de índices estratégicos (`idx_transactions_user_date`) para otimizar consultas em tabelas de alto volume.
+* Servidor HTTP nativo, persistência intercambiável (PostgreSQL, SQLite, JSON) com *Repository* e *Strategy*.
+* Testes JUnit 5 e E2E com Playwright em pipeline de CI/CD (GitHub Actions), ambiente conteinerizado com Docker.
+
+📊 **[FinControl](https://github.com/taylorconde/fincontrol)** API de controle financeiro em **Java 21 e Spring Boot 3** com ingestão em lote de extratos bancários.
+
+* Parsing de PDFs e planilhas, categorização com a API do Google Gemini, autenticação JWT.
+* PostgreSQL com migrations via Flyway, índices para consultas de alto volume e tratamento global de erros para facilitar o troubleshooting.
+
+💼 **Trajetória**
+
+* **Delfos** — Analista de Operações e Monitoramento (NOC) | Infraestrutura e Confiabilidade · *out/2026 – atual*
+* **Provedornet Telecomunicações** — Analista de Redes e Infraestrutura · *jan/2014 – nov/2022*
+* **Contax** — Analista de Suporte Técnico · *fev/2013 – dez/2013*
 
 🎯 **Abordagem Profissional**
 
-Eu combino o **desenvolvimento full-stack** com uma visão pragmática de **infraestrutura**, focando em soluções que:
-* Sejam fáceis de manter e fáceis de monitorar em produção.
-* Resolvam problemas reais de negócios de forma eficiente.
-* Tratem erros de forma graciosa, fornecendo *status codes* e *payloads* claros para quem consome a API.
-
-Seja investigando um erro complexo de integração ou arquitetando um novo fluxo no backend, eu trago eficiência operacional e segurança técnica desde o primeiro dia.
+Penso em sistemas a partir de como eles falham. Busco soluções que:
+* Sejam fáceis de observar: se não tem métrica, log ou alerta, não está pronto para produção.
+* Reduzam trabalho manual repetitivo com automação simples e versionada.
+* Deixem rastro: runbooks, RCAs e handovers claros para quem pega o próximo turno.
 
 📫 **Contato**
 * **LinkedIn:** [https://www.linkedin.com/in/john-taylor-verified](https://www.linkedin.com/in/john-taylor-verified)
